@@ -1,0 +1,19 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# Local environment and deployment settings
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Logs, archives and operating system files
+*.log
+*.zip
+.DS_Store
+Thumbs.db

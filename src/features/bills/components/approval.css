@@ -1,0 +1,112 @@
+.bulk-bar,
+.retry-actions,
+.approval-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.approval-list li > div {
+  flex: 1;
+  min-width: 0;
+}
+.approval-list small {
+  display: block;
+  font-size: 13px;
+  font-weight: 450;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.bulk-bar,
+.retry-actions {
+  flex-wrap: wrap;
+}
+.bulk-bar > span,
+.retry-actions span {
+  margin-right: auto;
+}
+.bulk-bar > span {
+  border-left: 1px solid #a8cfca;
+  padding-left: 12px;
+}
+.approval-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 10px;
+  margin: 0 24px 18px;
+  padding: 16px 20px;
+  background: #eef8f6;
+  border-radius: 12px;
+  color: #486660;
+  font-size: 13px;
+}
+.approval-totals strong {
+  display: block;
+  color: var(--ink);
+  font-size: 20px;
+}
+.approval-totals div:last-child {
+  text-align: right;
+}
+.approval-totals div:last-child strong {
+  color: var(--brand);
+}
+.approval-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.approval-list li {
+  padding: 14px 0;
+  color: var(--ink);
+}
+.approval-list li + li {
+  border-top: 1px solid var(--edge);
+}
+.approval-list .flags {
+  margin-top: 6px;
+}
+.bulk-confirm .MuiDialogActions-root {
+  padding: 14px 22px;
+}
+.approval-result .MuiAlert-message {
+  flex: 1;
+}
+.approval-result .approval-list {
+  max-height: min(40vh, 24rem);
+  overflow-y: auto;
+  background: white;
+  border-radius: 10px;
+  margin: 12px 0;
+  padding: 0 12px;
+}
+@media (max-width: 599px) {
+  .bulk-bar {
+    gap: 6px;
+    padding: 10px;
+  }
+  .bulk-bar button {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .bulk-confirm .MuiDialogContent-root {
+    padding-inline: 16px;
+  }
+  .approval-totals {
+    margin: 0 16px 14px;
+    padding: 12px;
+    gap: 6px;
+  }
+  .approval-totals strong {
+    font-size: 17px;
+  }
+  .approval-result .MuiAlert-icon {
+    display: none;
+  }
+  .approval-result .MuiAlert-action {
+    padding-left: 0;
+  }
+  .approval-list li {
+    align-items: start;
+    gap: 8px;
+  }
+}

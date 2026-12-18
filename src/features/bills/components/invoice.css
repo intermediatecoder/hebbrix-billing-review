@@ -1,0 +1,150 @@
+.editor .MuiDialog-paper:not(.MuiDialog-paperFullScreen) {
+  max-width: 850px;
+}
+.item-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.editor .item-toolbar {
+  padding: 8px 0;
+}
+.invoice-row {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 2.7fr) minmax(96px, 1fr) minmax(135px, 1.3fr) minmax(85px, 1fr)
+    44px;
+  gap: 14px;
+  align-items: start;
+  padding: 20px 0;
+  border-top: 1px solid var(--edge);
+}
+.editor input[type='number'] {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  appearance: textfield;
+}
+.editor input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.editor .MuiFormHelperText-root {
+  margin-inline: 0;
+}
+.line-amount {
+  display: grid;
+  text-align: right;
+}
+.line-amount span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.remove-line button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.remove-line button:hover {
+  background: #ffebee;
+  color: #b63746;
+}
+.invoice-summary {
+  display: grid;
+  grid-template-columns: 1fr minmax(150px, 1fr) 1fr;
+  align-items: center;
+  gap: 24px;
+  background: #f2f8f7;
+  border: 1px solid #d8e9e6;
+  border-radius: 12px;
+  padding: 18px 22px;
+  color: #49635f;
+  font-size: 13px;
+}
+.invoice-summary .MuiOutlinedInput-root {
+  background: white;
+}
+.summary-value {
+  display: grid;
+  gap: 3px;
+}
+.summary-value strong {
+  color: var(--ink);
+  font-size: 19px;
+}
+.net-amount {
+  text-align: right;
+  border-left: 1px solid #ccdfdc;
+  padding-left: 12px;
+}
+.net-amount strong {
+  color: var(--brand);
+  font-size: 23px;
+}
+.saved-comparison {
+  display: flex;
+  gap: 6px 20px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 12px;
+}
+.saved-comparison b {
+  margin-left: 4px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.edit-note {
+  margin: 0 auto 0 0;
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media (max-width: 680px) {
+  .invoice-summary {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
+  .summary-value {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .net-amount {
+    border-left: none;
+    border-top: 1px solid #ccdfdc;
+    padding: 10px 0 0;
+    text-align: left;
+  }
+  .saved-comparison {
+    justify-content: space-between;
+  }
+  .edit-note {
+    max-width: none;
+    width: 100%;
+  }
+}
+@media (max-width: 799px) {
+  .invoice-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 16px 10px;
+  }
+  .invoice-row .description {
+    grid-column: 1/-1;
+  }
+  .line-amount {
+    text-align: left;
+  }
+  .remove-line {
+    justify-self: end;
+  }
+}
+@media (max-width: 480px) {
+  .editor .MuiDialogContent-root {
+    padding-inline: 16px;
+  }
+  .editor .MuiDialogActions-root {
+    padding: 10px 16px;
+  }
+}
